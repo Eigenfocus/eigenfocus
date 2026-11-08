@@ -18,6 +18,7 @@ if ENV.has_key?("SELENIUM_REMOTE_HOST")
 
     if ENV["HEADLESS"] != 'false'
       options.add_argument("--headless")
+      options.add_argument("--blink-settings=primaryHoverType=2,availableHoverTypes=2,primaryPointerType=4,availablePointerTypes=4")
     end
 
     Capybara::Selenium::Driver.new(
@@ -50,6 +51,7 @@ else
 
     if ENV["HEADLESS"] != 'false'
       options.add_argument("--headless")
+      options.add_argument("--blink-settings=primaryHoverType=2,availableHoverTypes=2,primaryPointerType=4,availablePointerTypes=4")
     end
     options.add_argument("--disable-dev-shm-usage")
 
