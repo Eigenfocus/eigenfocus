@@ -294,7 +294,7 @@ GEM
       nio4r (~> 2.0)
     raabro (1.5.0)
     racc (1.8.1)
-    rack (3.2.8)
+    rack (3.2.9)
     rack-proxy (0.8.3)
       rack
     rack-session (2.1.2)
