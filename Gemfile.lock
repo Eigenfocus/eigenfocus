@@ -261,7 +261,7 @@ GEM
     nokogiri (1.19.7-x86_64-linux-musl)
       racc (~> 1.4)
     package_json (0.2.0)
-    pagy (43.8.8)
+    pagy (43.8.9)
       json
       uri
       yaml
