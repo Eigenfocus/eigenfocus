@@ -22,6 +22,8 @@ pt-BR:
         explanation: "Deletar essa label removerá todas as suas associações com issues, mas não removerá as issues."
         associations: "Esta label está associada com %{count_text}"
     issues:
+      index:
+        filters: "Filtros"
       issue:
         no_grouping: "Sem coluna"
       filter:
@@ -118,6 +120,7 @@ pt-BR:
         remove_cover: "Remover capa"
     issue_detail:
       header:
+        actions_title: "Ações da issue"
         issue_archived_at: "Esta issue foi arquivada em %{date}"
       cover:
         change: "Alterar"

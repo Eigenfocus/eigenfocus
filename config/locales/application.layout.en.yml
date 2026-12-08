@@ -12,6 +12,11 @@ en:
     theme: 'Theme'
     notifications: 'Notifications'
     help: 'Help'
+    account: 'Account'
+    open_menu: 'Open menu'
+    close_menu: 'Close menu'
+    dark_theme: 'Dark theme'
+    light_theme: 'Light theme'
   layouts:
     upgrade_modal:
       title: "Take your workflow further"
