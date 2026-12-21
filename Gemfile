@@ -77,7 +77,7 @@ group :development do
 end
 
 group :test do
-  gem "dry-validation", "~> 1.11"
+  gem "dry-validation", "~> 1.12"
   gem "capybara", "~> 3.40"
   gem "database_cleaner"
   gem "factory_bot_rails", "~> 6.5"
