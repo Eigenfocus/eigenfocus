@@ -50,5 +50,8 @@
     "jest": "^30.5.2",
     "react-svg": "^16.3.0",
     "webpack-dev-server": "^6.1.0"
+  },
+  "resolutions": {
+    "css-select": "^7.0.0"
   }
 }
