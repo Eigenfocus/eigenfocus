@@ -416,7 +416,7 @@ GEM
       rubyzip (>= 1.2.2, < 4.0)
       websocket (~> 1.0)
     semantic_range (3.1.1)
-    shakapacker (10.3.0)
+    shakapacker (10.3.2)
       activesupport (>= 5.2)
       package_json
       rack-proxy (>= 0.6.1)
@@ -550,7 +550,7 @@ DEPENDENCIES
   rubocop-rails-omakase
   ruby-vips (~> 2.0)
   selenium-webdriver (= 4.55.0)
-  shakapacker (~> 10.3.0)
+  shakapacker (~> 10.3.2)
   solid_cable (~> 4.1)
   solid_queue (~> 1.7)
   sqlite3 (>= 2.1)
