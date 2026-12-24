@@ -46,7 +46,7 @@ gem "ransack", "~> 6.1"
 gem "pagy", "~> 43.8"
 
 # Frontend app
-gem "shakapacker", "~> 10.3.0"
+gem "shakapacker", "~> 10.3.2"
 gem "react-rails", "~> 3.3"
 gem "js-routes", "~> 2.4"
 gem "i18n-js", "~> 4.2"
