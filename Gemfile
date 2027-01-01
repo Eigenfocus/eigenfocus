@@ -43,7 +43,7 @@ gem "solid_queue", "~> 1.7"
 
 # Filter and pagination
 gem "ransack", "~> 6.1"
-gem "pagy", "~> 43.8"
+gem "pagy", "~> 43.9"
 
 # Frontend app
 gem "shakapacker", "~> 10.3.2"
