@@ -261,7 +261,7 @@ GEM
     nokogiri (1.20.0-x86_64-linux-musl)
       racc (~> 1.4)
     package_json (0.2.0)
-    pagy (43.8.17)
+    pagy (43.9.0)
       json
       uri
       yaml
@@ -536,7 +536,7 @@ DEPENDENCIES
   importmap-rails
   js-routes (~> 2.4)
   json (~> 3)
-  pagy (~> 43.8)
+  pagy (~> 43.9)
   parallel_tests
   pg (~> 1.7)
   positioning (~> 0.5)
